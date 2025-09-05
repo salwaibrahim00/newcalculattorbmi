@@ -1,0 +1,10 @@
+C:\Users\salwa\source\repos\class\class\bin\Debug\@class.exe.config
+C:\Users\salwa\source\repos\class\class\bin\Debug\@class.exe
+C:\Users\salwa\source\repos\class\class\bin\Debug\@class.pdb
+C:\Users\salwa\source\repos\class\class\obj\Debug\class.csproj.AssemblyReference.cache
+C:\Users\salwa\source\repos\class\class\obj\Debug\class.Form1.resources
+C:\Users\salwa\source\repos\class\class\obj\Debug\class.Properties.Resources.resources
+C:\Users\salwa\source\repos\class\class\obj\Debug\class.csproj.GenerateResource.cache
+C:\Users\salwa\source\repos\class\class\obj\Debug\class.csproj.CoreCompileInputs.cache
+C:\Users\salwa\source\repos\class\class\obj\Debug\@class.exe
+C:\Users\salwa\source\repos\class\class\obj\Debug\@class.pdb

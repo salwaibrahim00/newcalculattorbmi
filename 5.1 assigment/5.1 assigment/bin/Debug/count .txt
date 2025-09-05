@@ -1,0 +1,21 @@
+Control name: button11, Type:Button, Value :button11 
+Control name: listBox1, Type:ListBox, Value : 
+Control name: label15, Type:Label, Value :BMI Calculator 
+Control name: tableLayoutPanel5, Type:TableLayoutPanel, Value : 
+Control name: button10, Type:Button, Value :End 
+Control name: button9, Type:Button, Value :Claculate  
+Control name: button8, Type:Button, Value :Start over 
+Control name: tableLayoutPanel4, Type:TableLayoutPanel, Value : 
+Control name: tableLayoutPanel3, Type:TableLayoutPanel, Value : 
+Control name: label11, Type:Label, Value :Inches to meters 
+Control name: label10, Type:Label, Value :pounds to kilograms 
+Control name: button2, Type:Button, Value :Calcualte BMI in a month 
+Control name: label9, Type:Label, Value :BMI IN A MONTH 
+Control name: textBox9, Type:TextBox, Value :3.50 
+Control name: label8, Type:Label, Value :AMOUNT OF CALORIES A DAY 
+Control name: textBox10, Type:TextBox, Value : 
+Control name: pictureBox1, Type:PictureBox, Value : 
+Control name: tableLayoutPanel2, Type:TableLayoutPanel, Value : 
+Control name: tableLayoutPanel1, Type:TableLayoutPanel, Value : 
+Control name: button1, Type:Button, Value :Calculate 
+Control name: textBox4, Type:TextBox, Value :15 

@@ -1,0 +1,11 @@
+C:\Users\salwa\source\repos\week 4\week 4\bin\Debug\week 4.exe.config
+C:\Users\salwa\source\repos\week 4\week 4\bin\Debug\week 4.exe
+C:\Users\salwa\source\repos\week 4\week 4\bin\Debug\week 4.pdb
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week 4.csproj.AssemblyReference.cache
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week_4.Form1.resources
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week_4.Properties.Resources.resources
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week 4.csproj.GenerateResource.cache
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week 4.csproj.CoreCompileInputs.cache
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week 4.exe
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\week 4.pdb
+C:\Users\salwa\source\repos\week 4\week 4\obj\Debug\project_programming.Form1.resources

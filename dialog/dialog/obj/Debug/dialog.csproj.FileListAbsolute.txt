@@ -1,0 +1,10 @@
+C:\Users\salwa\source\repos\dialog\dialog\bin\Debug\dialog.exe.config
+C:\Users\salwa\source\repos\dialog\dialog\bin\Debug\dialog.exe
+C:\Users\salwa\source\repos\dialog\dialog\bin\Debug\dialog.pdb
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.csproj.AssemblyReference.cache
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.Form1.resources
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.Properties.Resources.resources
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.csproj.GenerateResource.cache
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.csproj.CoreCompileInputs.cache
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.exe
+C:\Users\salwa\source\repos\dialog\dialog\obj\Debug\dialog.pdb

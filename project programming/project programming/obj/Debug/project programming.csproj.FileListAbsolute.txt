@@ -1,0 +1,10 @@
+C:\Users\salwa\source\repos\project programming\project programming\bin\Debug\project programming.exe.config
+C:\Users\salwa\source\repos\project programming\project programming\bin\Debug\project programming.exe
+C:\Users\salwa\source\repos\project programming\project programming\bin\Debug\project programming.pdb
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project programming.csproj.AssemblyReference.cache
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project_programming.Form1.resources
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project_programming.Properties.Resources.resources
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project programming.csproj.GenerateResource.cache
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project programming.csproj.CoreCompileInputs.cache
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project programming.exe
+C:\Users\salwa\source\repos\project programming\project programming\obj\Debug\project programming.pdb

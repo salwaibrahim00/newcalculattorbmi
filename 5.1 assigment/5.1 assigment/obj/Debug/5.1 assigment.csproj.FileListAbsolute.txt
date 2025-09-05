@@ -1,0 +1,11 @@
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\bin\Debug\5.1 assigment.exe.config
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\bin\Debug\5.1 assigment.exe
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\bin\Debug\5.1 assigment.pdb
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\5.1 assigment.csproj.AssemblyReference.cache
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\_5._1_assigment.Form1.resources
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\_5._1_assigment.Properties.Resources.resources
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\5.1 assigment.csproj.GenerateResource.cache
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\5.1 assigment.csproj.CoreCompileInputs.cache
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\5.1 assigment.exe
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\5.1 assigment.pdb
+C:\Users\salwa\source\repos\5.1 assigment\5.1 assigment\obj\Debug\_5._1_assigment.Form2.resources

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dialog", "dialog\dialog.csproj", "{379BCF00-81CC-4653-A0A1-43254CCAA82B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{379BCF00-81CC-4653-A0A1-43254CCAA82B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{379BCF00-81CC-4653-A0A1-43254CCAA82B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{379BCF00-81CC-4653-A0A1-43254CCAA82B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{379BCF00-81CC-4653-A0A1-43254CCAA82B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {863E388C-5F38-4F74-8F7C-31ECB622A03E}
+	EndGlobalSection
+EndGlobal

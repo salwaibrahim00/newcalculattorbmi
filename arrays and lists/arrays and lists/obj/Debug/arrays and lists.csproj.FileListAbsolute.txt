@@ -1,0 +1,10 @@
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\bin\Debug\arrays and lists.exe.config
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\bin\Debug\arrays and lists.exe
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\bin\Debug\arrays and lists.pdb
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays and lists.csproj.AssemblyReference.cache
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays_and_lists.Form1.resources
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays_and_lists.Properties.Resources.resources
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays and lists.csproj.GenerateResource.cache
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays and lists.csproj.CoreCompileInputs.cache
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays and lists.exe
+C:\Users\salwa\source\repos\arrays and lists\arrays and lists\obj\Debug\arrays and lists.pdb
